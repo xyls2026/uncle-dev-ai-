@@ -1,0 +1,2 @@
+# optional: COM-based .lnk parsing (more accurate)
+pywin32>=306

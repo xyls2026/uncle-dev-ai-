@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Project outputs
+logs/
+reports/
+backups/
+archive_doctracecleaner/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Conflict copies
+*-DESKTOP-*.py
+*-DESKTOP-*.md
